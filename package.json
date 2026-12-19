@@ -45,7 +45,7 @@
 	"devDependencies": {
 		"@w0s/markuplint-config": "4.1.0",
 		"@w0s/stylelint-config": "5.0.1",
-		"concurrently": "10.0.6",
+		"concurrently": "10.1.0",
 		"markuplint": "5.10.0",
 		"oxfmt": "0.75.0",
 		"postcss": "8.5.32",
