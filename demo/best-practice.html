@@ -15,26 +15,6 @@
 			<h1>Best practice</h1>
 
 			<section>
-				<h2><code>box-sizing</code> for all elements</h2>
-
-				<div class="box">200px × 100px</div>
-
-				<details open>
-					<summary>Details</summary>
-					<div class="box">
-						200px × 100px
-						<p><small>(<code>::details-content</code>)</small></p>
-					</div>
-				</details>
-
-				<p><button command="show-modal" commandfor="modal-boxsizing">show modal dialog</button></p>
-
-				<dialog id="modal-boxsizing" autofocus="">
-					<p>Modal dialog</p>
-
-					<button command="close" commandfor="modal-boxsizing">Close</button>
-				</dialog>
-
 				<style>
 					@scope {
 						:scope > * + * {
@@ -57,6 +37,26 @@
 						}
 					}
 				</style>
+
+				<h2><code>box-sizing</code> for all elements</h2>
+
+				<div class="box">200px × 100px</div>
+
+				<details open>
+					<summary>Details</summary>
+					<div class="box">
+						200px × 100px
+						<p><small>(<code>::details-content</code>)</small></p>
+					</div>
+				</details>
+
+				<p><button command="show-modal" commandfor="modal-boxsizing">show modal dialog</button></p>
+
+				<dialog id="modal-boxsizing" autofocus="">
+					<p>Modal dialog</p>
+
+					<button command="close" commandfor="modal-boxsizing">Close</button>
+				</dialog>
 			</section>
 
 			<section>
@@ -95,6 +95,18 @@
 			</section>
 
 			<section>
+				<style>
+					@scope {
+						dt {
+							font-weight: bolder;
+						}
+
+						dd {
+							margin-inline-start: 1em;
+						}
+					}
+				</style>
+
 				<h2><code>text-autospace</code></h2>
 
 				<dl lang="ja">
@@ -107,7 +119,15 @@
 						<dd>日本語 English 日本語 2000年1月2日</dd>
 					</div>
 				</dl>
+			</section>
 
+			<section>
+				<h2><code>text-decoration-thickness</code> for anchor link</h2>
+
+				<p><a href="">Link</a></p>
+			</section>
+
+			<section>
 				<style>
 					@scope {
 						dt {
@@ -119,15 +139,7 @@
 						}
 					}
 				</style>
-			</section>
 
-			<section>
-				<h2><code>text-decoration-thickness</code> for anchor link</h2>
-
-				<p><a href="">Link</a></p>
-			</section>
-
-			<section>
 				<h2><code>text-decoration-inset</code></h2>
 
 				<dl lang="ja">
@@ -148,18 +160,6 @@
 						<dd><del>こんにちは</del><del>こんばんは</del></dd>
 					</div>
 				</dl>
-
-				<style>
-					@scope {
-						dt {
-							font-weight: bolder;
-						}
-
-						dd {
-							margin-inline-start: 1em;
-						}
-					}
-				</style>
 			</section>
 
 			<section>
@@ -170,6 +170,16 @@
 			</section>
 
 			<section>
+				<style>
+					@import url('https://fonts.googleapis.com/css2?family=Inter&text=0123456789');
+
+					@scope {
+						table {
+							font-family: 'Inter';
+						}
+					}
+				</style>
+
 				<h2><code>font-variant-numeric</code> for Table</h2>
 
 				<table>
@@ -182,19 +192,17 @@
 						</tr>
 					</tbody>
 				</table>
-
-				<style>
-					@import url('https://fonts.googleapis.com/css2?family=Inter&text=0123456789');
-
-					@scope {
-						table {
-							font-family: 'Inter';
-						}
-					}
-				</style>
 			</section>
 
 			<section>
+				<style>
+					@scope {
+						td {
+							border: 1px solid;
+						}
+					}
+				</style>
+
 				<h2><code>border-collapse</code> for Table</h2>
 
 				<table>
@@ -209,14 +217,6 @@
 						</tr>
 					</tbody>
 				</table>
-
-				<style>
-					@scope {
-						td {
-							border: 1px solid;
-						}
-					}
-				</style>
 			</section>
 		</main>
 	</body>
